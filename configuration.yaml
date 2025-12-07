@@ -1,0 +1,16 @@
+mqtt:
+  sensor:
+    - name: "Adithya Temperature"
+      state_topic: "home/adithya-2025/sensor"
+      value_template: "{{ value_json.temperature }}"
+      unit_of_measurement: "°C"
+
+    - name: "Adithya Humidity"
+      state_topic: "home/adithya-2025/sensor"
+      value_template: "{{ value_json.humidity }}"
+      unit_of_measurement: "%"
+
+    - name: "Adithya Gas Level"
+      state_topic: "home/adithya-2025/sensor"
+      value_template: "{{ value_json.gas_level }}"
+      unit_of_measurement: "PPM"
